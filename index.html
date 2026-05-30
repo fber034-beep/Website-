@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jasa Pembuatan Website Terjangkau</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* CSS Dasar */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        /* Header & Hero Section */
+        header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        header p {
+            font-size: 1.1rem;
+            max-width: 700px;
+            margin: 0 auto 30px auto;
+            color: #e0e0e0;
+        }
+        .btn-cta {
+            background-color: #ff9800;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 25px;
+            font-size: 1.1rem;
+            transition: background 0.3s;
+        }
+        .btn-cta:hover {
+            background-color: #e68a00;
+        }
+
+        /* Pricing Section */
+        .pricing-section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+        .pricing-section h2 {
+            font-size: 2rem;
+            margin-bottom: 15px;
+            color: #1e3c72;
+        }
+        .pricing-section .sub-title {
+            font-size: 1.1rem;
+            color: #666;
+            margin-bottom: 40px;
+        }
+        .pricing-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .pricing-card {
+            background: white;
+            border-radius: 15px;
+            padding: 40px 20px;
+            width: 100%;
+            max-width: 350px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            transition: transform 0.3s, box-shadow 0.3s;
+            position: relative;
+        }
+        .pricing-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        .pricing-card h3 {
+            font-size: 1.5rem;
+            color: #333;
+            margin-bottom: 15px;
+        }
+        .pricing-card .price {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #2a5298;
+            margin-bottom: 20px;
+        }
+        .pricing-card ul {
+            list-style: none;
+            margin-bottom: 30px;
+            text-align: left;
+        }
+        .pricing-card ul li {
+            margin-bottom: 12px;
+            padding-left: 25px;
+            position: relative;
+            font-size: 0.95rem;
+        }
+        .pricing-card ul li::before {
+            content: '✓';
+            color: #4CAF50;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+        .btn-wa {
+            display: inline-block;
+            background-color: #25D366;
+            color: white;
+            text-decoration: none;
+            padding: 12px 20px;
+            border-radius: 8px;
+            font-weight: 600;
+            width: 100%;
+            transition: background 0.3s;
+            text-align: center;
+        }
+        .btn-wa:hover {
+            background-color: #1ebe57;
+        }
+        .popular-badge {
+            background-color: #ff9800;
+            color: white;
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        /* Responsif */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            .pricing-container {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Jasa Pembuatan Website Murah & Cepat</h1>
+        <p>Bisa untuk kebutuhan Jualan, UMKM, Landing Page, hingga Tugas Sekolah atau Kuliah Anda. Serahkan kodenya pada kami, semua beres sesuai request!</p>
+        <a href="#paket" class="btn-cta">Lihat Pilihan Paket</a>
+    </header>
+
+    <section id="paket" class="pricing-section">
+        <h2>Pilih Paket Sesuai Kebutuhan</h2>
+        <p class="sub-title">Kami juga biasa mengerjakan berbagai project website custom untuk tugas Anda.</p>
+        
+        <div class="pricing-container">
+            
+            <div class="pricing-card">
+                <h3>Paket File Kode</h3>
+                <div class="price">Rp 150.000</div>
+                <p style="font-size: 0.9rem; color: #666; margin-bottom: 20px;">Cocok untuk tugas sekolah/kuliah atau jika sudah punya hosting.</p>
+                <ul>
+                    <li>Dapat File Mentah (HTML, CSS, JS)</li>
+                    <li>Website 3 Halaman</li>
+                    <li>Desain Responsif (Bagus di HP)</li>
+                    <li>Tombol WhatsApp Aktif</li>
+                    <li>Pengerjaan Cepat 1-2 Hari</li>
+                </ul>
+                <a href="https://api.whatsapp.com/send?phone=6282258735149&text=Halo%20Admin,%20saya%20mau%20pesan%20*PAKET%20FILE%20KODE*%20(Rp%20150.000).%20Bisa%20bantu%20jelaskan%20cara%20order?" target="_blank" class="btn-wa">Pesan Paket</a>
+            </div>
+
+            <div class="pricing-card">
+                <div class="popular-badge">PALING DIMINATI</div>
+                <h3>Paket Lite Bisnis</h3>
+                <div class="price">Rp 450.000</div>
+                <p style="font-size: 0.9rem; color: #666; margin-bottom: 20px;">Terima beres, website jualan langsung online.</p>
+                <ul>
+                    <li><strong>Termasuk</strong> Domain (.com/.id) 1 Tahun</li>
+                    <li><strong>Termasuk</strong> Hosting 1 Tahun</li>
+                    <li>Website 3 Halaman Utama</li>
+                    <li>Desain Modern & Responsif HP</li>
+                    <li>Integrasi Google Maps & WA</li>
+                    <li>Pengerjaan Cepat 2-3 Hari</li>
+                </ul>
+                <a href="https://api.whatsapp.com/send?phone=6282258735149&text=Halo%20Admin,%20saya%20mau%20pesan%20*PAKET%20LITE%20BISNIS*%20(Rp%20450.000).%20Website%20sudah%20langsung%20online%20kan%20ya?" target="_blank" class="btn-wa">Pesan Paket</a>
+            </div>
+
+            <div class="pricing-card">
+                <h3>Paket Pro & Tugas</h3>
+                <div class="price">Rp 750.000</div>
+                <p style="font-size: 0.9rem; color: #666; margin-bottom: 20px;">Untuk web custom, tugas kompleks, atau isi lebih banyak.</p>
+                <ul>
+                    <li><strong>Termasuk</strong> Domain & Hosting 1 Tahun</li>
+                    <li>Website Lebih Luas (5 - 7 Halaman)</li>
+                    <li>Bisa untuk Tugas Kuliah/Sekolah Ribet</li>
+                    <li>Fitur Formulir Kontak / Reservasi</li>
+                    <li>Kapasitas Penyimpanan Lebih Besar</li>
+                    <li>Pengerjaan 4-6 Hari</li>
+                </ul>
+                <a href="https://api.whatsapp.com/send?phone=6282258735149&text=Halo%20Admin,%20saya%20mau%20pesan%20*PAKET%20PRO%20%26%20TUGAS*%20(Rp%20750.000).%20Bisa%20request%20custom%20isinya?" target="_blank" class="btn-wa">Pesan Paket</a>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Jasa Web Profesional. Solusi Website Murah, Cepat, dan Terpercaya.</p>
+        <p style="color: #aaa; font-size: 14px; margin-top: 10px;">Hubungi WhatsApp: +62 822-5873-5149</p>
+    </footer>
+
+</body>
+</html>
